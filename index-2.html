@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<!--Elemento <head> provee información general (metadatos) del documento, incluyendo título y enlaces a las hojas de estilos.-->
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <title>Nivel 2 Belluccia</title>
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+
+        <!-- Íconos de Bootstrap-->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" rel="stylesheet" />
+
+        <!-- Tipografías de Google-->
+        <link rel="preconnect" href="https://fonts.gstatic.com" />
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@700&amp;display=swap" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&amp;display=swap" rel="stylesheet" />
+
+        <!-- Estilos CSS (incluye Bootstrap)-->
+        <link href="css/styles.css" rel="stylesheet" />
+    </head>
+
+
+    <!--El elemento <body> define el cuerpo del HTML, es decir, todo el contenido *visible* en una página web.-->
+    <body id="page-top">
+
+        <!-- Navegación (barra superior)-->
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top shadow-sm" id="mainNav">
+            <div class="container px-5">
+                <a class="navbar-brand fw-bold" href="https://www.fifa.com/es/home">FIFA</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                    Menú
+                    <i class="bi-list"></i>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarResponsive">
+                    <ul class="navbar-nav ms-auto me-4 my-3 my-lg-0">
+                        <li class="nav-item"><a class="nav-link me-lg-3" href="#frase">Cita</a></li>
+                        <li class="nav-item"><a class="nav-link me-lg-3" href="#features">Íconos</a></li>
+                    </ul>
+                    <a class="btn btn-primary rounded-pill px-3 mb-2 mb-lg-0" href="https://www.google.com/maps/place/Estadio+Nueva+York+Nueva+Jersey/@40.8141118,-74.0753312,18.83z/data=!4m6!3m5!1s0x89c2f861ad5902bf:0x8184280d31051734!8m2!3d40.8135064!4d-74.074457!16zL20vMGRua3Bo?entry=ttu&g_ep=EgoyMDI2MDYxMC4wIKXMDSoASAFQAw%3D%3D">
+                        <span class="d-flex align-items-center">
+                            <i class="bi-geo-alt-fill me-2"></i>
+                            <span class="small">Cómo llegar</span>
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </nav>
+
+
+        <!-- Portada-->
+        <header class="masthead">
+            <div class="container px-5">
+                <div class="row gx-5 align-items-center">
+                    <div class="col-lg-6">
+
+                        <!-- Texto de la portada-->
+                        <div class="mb-5 mb-lg-0 text-center text-lg-start">
+                            <h1>Empieza el mundial 2026</h1>
+                            <p>Con muchas chances de ser el último mundial de muchas estrellas en el fútbol, una de ellas la más importante: Lionel Andrés Messi.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+
+                        <!-- Imagen de la portada-->
+                        <img class="img-fluid d-block mx-auto world-cup-image" src="assets/img/imagen-1.png" alt="Imagen principal" width="408" />
+                    </div>
+                </div>
+            </div>
+        </header>
+
+
+        <!-- Módulo corto con una cita-->
+        <aside class="text-center bg-gradient-primary-to-secondary" id="frase">
+            <div class="container px-5">
+                <div class="row gx-5 justify-content-center">
+                    <div class="col-xl-8">
+                        <h2>"Elijo creer"</h2>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+
+        <!-- Módulo grande con 4 íconos-->
+        <section id="features">
+            <div class="container px-5">
+                <div class="row gx-5 align-items-center">
+                    <div class="col-lg-8 order-lg-1 mb-5 mb-lg-0">
+                        <div class="container-fluid px-5">
+                            <div class="row gx-5">
+                                <div class="col-md-6 mb-5">
+
+                                    <!-- Ícono 1-->
+                                    <div class="text-center">
+                                        <svg class="icon-feature world-cup-icon d-block mb-3 mx-auto" viewBox="0 0 64 64" role="img" aria-label="Pelota de fútbol">
+                                            <circle cx="32" cy="32" r="25"></circle>
+                                            <polygon points="32 18 43 26 39 39 25 39 21 26"></polygon>
+                                            <line x1="32" y1="18" x2="32" y2="7"></line>
+                                            <line x1="43" y1="26" x2="55" y2="22"></line>
+                                            <line x1="39" y1="39" x2="47" y2="50"></line>
+                                            <line x1="25" y1="39" x2="17" y2="50"></line>
+                                            <line x1="21" y1="26" x2="9" y2="22"></line>
+                                        </svg>
+                                        <h3 class="font-alt">Pasión</h3>
+                                        <p class="text-muted mb-0">Un sentimiento que se vive en cada partido.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-5">
+
+                                    <!-- Ícono 2-->
+                                    <div class="text-center">
+                                        <svg class="icon-feature world-cup-icon d-block mb-3 mx-auto" viewBox="0 0 64 64" role="img" aria-label="Botín de fútbol">
+                                            <path d="M14 39c8 3 18 2 29-2l6-16 6 3-5 19c-1 4-4 6-8 6H14c-5 0-8-3-8-8v-8c2 3 5 5 8 6z"></path>
+                                            <path d="M43 37c-2 4-5 6-10 6H12"></path>
+                                            <line x1="25" y1="38" x2="21" y2="31"></line>
+                                            <line x1="32" y1="36" x2="28" y2="29"></line>
+                                            <line x1="39" y1="33" x2="35" y2="27"></line>
+                                            <line x1="18" y1="51" x2="15" y2="57"></line>
+                                            <line x1="31" y1="51" x2="29" y2="57"></line>
+                                            <line x1="44" y1="50" x2="46" y2="56"></line>
+                                        </svg>
+                                        <h3 class="font-alt">Orgullo</h3>
+                                        <p class="text-muted mb-0">Representar los colores que nos unen.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 mb-5 mb-md-0">
+
+                                    <!-- Ícono 3-->
+                                    <div class="text-center">
+                                        <svg class="icon-feature world-cup-icon d-block mb-3 mx-auto" viewBox="0 0 64 64" role="img" aria-label="Guante de arquero">
+                                            <path d="M17 31V13c0-3 2-5 5-5s5 2 5 5v15"></path>
+                                            <path d="M27 28V10c0-3 2-5 5-5s5 2 5 5v18"></path>
+                                            <path d="M37 29V13c0-3 2-5 5-5s5 2 5 5v22"></path>
+                                            <path d="M17 31l-4-6c-2-3-5-3-7-1s-2 5 0 8l11 17c3 5 8 8 14 8h6c8 0 14-6 14-14V29"></path>
+                                            <path d="M23 46h19"></path>
+                                            <path d="M21 37h22"></path>
+                                        </svg>
+                                        <h3 class="font-alt">Sufrir</h3>
+                                        <p class="text-muted mb-0">Cada minuto cuenta hasta el último silbato.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+
+                                    <!-- Ícono 4-->
+                                    <div class="text-center">
+                                        <svg class="icon-feature world-cup-icon d-block mb-3 mx-auto" viewBox="0 0 64 64" role="img" aria-label="Camiseta de fútbol">
+                                            <path d="M22 10l10 6 10-6 14 8-8 14-6-3v25H22V29l-6 3-8-14z"></path>
+                                            <path d="M22 10c2 7 18 7 20 0"></path>
+                                            <line x1="32" y1="27" x2="32" y2="46"></line>
+                                            <line x1="25" y1="34" x2="39" y2="34"></line>
+                                        </svg>
+                                        <h3 class="font-alt">Unidos</h3>
+                                        <p class="text-muted mb-0">Millones de voces alentando como una sola.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 order-lg-0">
+
+                        <!-- Imagen del módulo de íconos-->
+                        <img class="img-fluid d-block mx-auto world-cup-image" src="assets/img/imagen-2.png" alt="Imagen de la sección features" width="408" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Módulo con imagen de fondo-->
+        <section class="history-banner">
+            <div class="container px-5 history-banner-content">
+                <span class="history-banner-label">Final 2026</span>
+                <h2>Un mundial que hará historia</h2>
+            </div>
+        </section>
+
+
+        <!-- Pie de página (footer)-->
+        <footer class="bg-black text-center py-5">
+            <div class="container px-5">
+                <div class="text-white-50 small">
+                    <div class="mb-2">Viví el mundial desde cualquier parte del mundo</div>
+                    <a href="https://www.youtube.com/watch?v=Cky9fqD-7Zo">Pura emoción</a>
+                    <span class="mx-1">&middot;</span>
+                    <a href="https://www.instagram.com/fifaworldcup/">Instagram</a>
+                    <span class="mx-1">&middot;</span>
+                    <a href="https://www.infobae.com/mexico/deportes/2026/06/03/el-fin-de-una-era-las-6-leyendas-del-futbol-que-jugaran-su-ultimo-mundial-en-2026/">Leyendas</a>
+                </div>
+            </div>
+        </footer>
+
+
+        <!-- JavaScript de Bootstrap-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+
+        
+        <!-- JavaScript del sitio-->
+        <script src="js/scripts.js"></script>
+    </body>
+</html>
